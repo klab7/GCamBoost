@@ -17,6 +17,7 @@ object Flags {
     val fVideoCinematic24FPS = arrayOf("camcorder.stoop")
     val fVideoCinematic4K = arrayOf("camcorder.peregrine")
     val fAV1Codec = arrayOf("camcorder.jellybean_setting", "camcorder_jellybean_feature")
+    val fCreatorTools = arrayOf("camera.enable_granite", "camera.enable_granite_eligibility", "camera.enable_biotite", "camera.enable_biotite_eligibility", "camera.biotite_auto_scroll_discovery", "camera.biotite_auto_scroll_eligibility", "camera.enable_basalt", "camera.enable_basalt_eligibility", "camera.enable_slate", "camera.enable_slate_eligibility", "camera.enable_mica", "camera.enable_mica_eligibility")
 
     // Need hardware support.
     val fVideoBoost = arrayOf("camcorder_sapphire_opt", "camcorder.sapphire_opt_eligible")
